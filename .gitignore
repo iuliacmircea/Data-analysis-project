@@ -1,0 +1,16 @@
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Operating system and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Raw Binance files: may not be re-hosted (Binance Vision terms) and are
+# several hundred MB. Recreate them with: python code/01_get_data.py
+data/raw/
+*.part

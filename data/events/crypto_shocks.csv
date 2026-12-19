@@ -1,14 +1,14 @@
 date_utc,time_utc,name,assets,known_in_advance,verified,source_url,note
-2020-03-12,,COVID crash (Black Thursday),BTC ETH,,no,,candidate: check date and add source
-2021-05-19,,"May 2021 crash (China crackdown, leverage flush)",BTC ETH,,no,,candidate: check date and add source
-2022-05-09,,Terra/UST depeg and LUNA collapse,BTC ETH,,no,,candidate: check date and add source
-2022-06-13,,Celsius freezes withdrawals,BTC ETH,,no,,candidate: check date and add source
-2022-09-15,,Ethereum Merge (proof of stake),ETH,,no,,candidate: check date and add source
-2022-11-08,,"FTX collapse (Binance deal, withdrawals halted)",BTC ETH,,no,,candidate: check date and add source
-2023-03-11,,SVB failure and USDC depeg,BTC ETH,,no,,candidate: check date and add source
-2023-06-05,,SEC sues Binance (Coinbase on 6 June),BTC ETH,,no,,candidate: check date and add source
-2024-01-10,,SEC approves spot bitcoin ETFs,BTC,,no,,candidate: check date and add source
-2024-04-20,,Bitcoin halving,BTC,,no,,candidate: check date and add source
-2024-08-05,,Yen carry-trade unwind sell-off,BTC ETH,,no,,candidate: check date and add source
-2025-02-21,,Bybit hack,BTC ETH,,no,,candidate: check date and add source
-2025-10-10,,Tariff announcement and record liquidations,BTC ETH,,no,,candidate: check date and add source
+2020-03-12,10:30,COVID crash (Black Thursday),BTC ETH,no,yes,https://fortune.com/2020/03/12/bitcoin-coronavirus-crash-cryptocurrencies/,Plunge began ~06:30 ET (Fortune); BTC lost ~40% on the day (Reuters); second leg overnight into 13 Mar UTC
+2021-05-19,,"May 2021 crash (China crackdown, leverage flush)",BTC ETH,no,yes,https://www.aljazeera.com/economy/2021/5/19/china-bans-finance-firms-from-servicing-crypto-transactions,Chinese industry bodies' statement came out 18 May; the crash (BTC to ~$30k) hit on 19 May UTC
+2022-05-09,,Terra/UST depeg and LUNA collapse,BTC ETH,no,yes,https://www.coindesk.com/tech/2022/05/10/ust-stablecoin-veers-wildly-from-dollar-peg-heres-the-latest/,UST first slipped 7 May; second depeg Mon 9 May with BTC -10% that day; BTC broke $30k early 10 May; LUNA collapse 10-12 May
+2022-06-13,02:10,Celsius freezes withdrawals,BTC ETH,no,yes,https://blockworks.co/news/celsius-lending-platform-suspends-withdrawals-and-transfers,Announced Sun 12 Jun 22:10 ET = Mon 13 Jun UTC
+2022-09-15,06:42,Ethereum Merge (proof of stake),ETH,yes,yes,https://ethereum.org/en/history/,TTD reached 06:42:42 UTC; date set by EF Mainnet Merge announcement of 24 Aug 2022
+2022-11-08,,"FTX collapse (Binance deal, withdrawals halted)",BTC ETH,no,yes,https://www.coindesk.com/business/2022/11/08/ftx-reaches-deal-with-binance-amid-liquidity-scare-sam-bankman-fried-says/,Binance deal tweeted shortly after 11:00 ET (~16:00 UTC) per Reuters; Binance walked away 9 Nov
+2023-03-11,03:11,SVB failure and USDC depeg,BTC ETH,no,yes,https://fortune.com/crypto/2023/03/10/circle-reveals-3-3-billion-stuck-silicon-valley-bank-usdc-wobbles-against-peg,SVB closed Fri 10 Mar; Circle tweet 22:11 ET Fri 10 Mar = Sat 11 Mar UTC; USDC fell to ~$0.87; recovered after 12 Mar backstop
+2023-06-05,,SEC sues Binance (Coinbase on 6 June),BTC ETH,no,yes,https://www.sec.gov/news/press-release/2023-101,SEC filed 13 charges against Binance and CZ; Coinbase was sued the next day
+2024-01-10,,SEC approves spot bitcoin ETFs,BTC,yes,yes,https://www.sec.gov/news/statement/gensler-statement-spot-bitcoin-011023,10 Jan was the final SEC deadline; approval after US close; fake SEC X post on 9 Jan moved prices a day early; trading began 11 Jan
+2024-04-20,00:09,Bitcoin halving,BTC,yes,yes,https://www.blockchain.com/explorer/blocks/btc/840000,Block 840000 mined Fri 19 Apr 20:09 ET = Sat 20 Apr UTC
+2024-08-05,,Yen carry-trade unwind sell-off,BTC ETH,no,yes,https://www.coindesk.com/markets/2024/08/05/first-mover-americas-bitcoin-crashes-to-50k-as-perfect-storm-hits-crypto-market,Sell-off started over the weekend and worsened in Asian hours Mon 5 Aug; ETH worst day since 2021
+2025-02-21,14:13,Bybit hack,BTC ETH,no,yes,https://www.bybit.com/en/learn/this-week-in-bybit/bybit-security-incident-timeline,Cold wallet drained 14:13 UTC; Bybit CEO confirmed on X 15:44 UTC; linked to Lazarus Group
+2025-10-10,20:50,Tariff announcement and record liquidations,BTC ETH,no,yes,https://www.presidency.ucsb.edu/documents/truth-social-posts-october-10-2025,100% China tariff post 13:50 PT; earlier threat post 14:57 UTC; ~$19bn liquidated (record); already 11 Oct in Asia

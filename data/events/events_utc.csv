@@ -4,6 +4,7 @@ FOMC-2020-01-29,FOMC,True,2020-01-29 14:00 EST,2020-01-29 19:00,2020-01-29,hold,
 CPI-2020-02-13,CPI,True,2020-02-13 08:30 EST,2020-02-13 13:30,2020-02-13,CPI for 2020-01,,https://www.bls.gov/news.release/archives/cpi_02132020.htm
 FOMC-2020-03-03,FOMC,False,2020-03-03 10:00 EST,2020-03-03 15:00,2020-03-03,cut 50 bp,"Emergency cut; meeting held March 2, statement released March 3",https://www.federalreserve.gov/newsevents/pressreleases/monetary20200303a.htm
 CPI-2020-03-11,CPI,True,2020-03-11 08:30 EDT,2020-03-11 12:30,2020-03-11,CPI for 2020-02,,https://www.bls.gov/news.release/archives/cpi_03112020.htm
+CRYPTO-2020-03-12-0,CRYPTO,False,,2020-03-12 10:30,2020-03-12,COVID crash (Black Thursday),Plunge began ~06:30 ET (Fortune); BTC lost ~40% on the day (Reuters); second leg overnight into 13 Mar UTC,https://fortune.com/2020/03/12/bitcoin-coronavirus-crash-cryptocurrencies/
 FOMC-2020-03-15,FOMC,False,2020-03-15 17:00 EDT,2020-03-15 21:00,2020-03-15,cut 100 bp,Emergency cut on a Sunday; replaced the March 17-18 meeting,https://www.federalreserve.gov/newsevents/pressreleases/monetary20200315a.htm
 FOMC-2020-03-23,FOMC,False,2020-03-23 08:00 EDT,2020-03-23 12:00,2020-03-23,hold,Open-ended Treasury and agency MBS purchases; rate unchanged,https://www.federalreserve.gov/newsevents/pressreleases/monetary20200323a.htm
 CPI-2020-04-10,CPI,True,2020-04-10 08:30 EDT,2020-04-10 12:30,2020-04-10,CPI for 2020-03,,https://www.bls.gov/news.release/archives/cpi_04102020.htm
@@ -29,6 +30,7 @@ FOMC-2021-03-17,FOMC,True,2021-03-17 14:00 EDT,2021-03-17 18:00,2021-03-17,hold,
 CPI-2021-04-13,CPI,True,2021-04-13 08:30 EDT,2021-04-13 12:30,2021-04-13,CPI for 2021-03,,https://www.bls.gov/news.release/archives/cpi_04132021.htm
 FOMC-2021-04-28,FOMC,True,2021-04-28 14:00 EDT,2021-04-28 18:00,2021-04-28,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20210428a.htm
 CPI-2021-05-12,CPI,True,2021-05-12 08:30 EDT,2021-05-12 12:30,2021-05-12,CPI for 2021-04,,https://www.bls.gov/news.release/archives/cpi_05122021.htm
+CRYPTO-2021-05-19-1,CRYPTO,False,,2021-05-19,2021-05-19,"May 2021 crash (China crackdown, leverage flush)",Chinese industry bodies' statement came out 18 May; the crash (BTC to ~$30k) hit on 19 May UTC,https://www.aljazeera.com/economy/2021/5/19/china-bans-finance-firms-from-servicing-crypto-transactions
 CPI-2021-06-10,CPI,True,2021-06-10 08:30 EDT,2021-06-10 12:30,2021-06-10,CPI for 2021-05,,https://www.bls.gov/news.release/archives/cpi_06102021.htm
 FOMC-2021-06-16,FOMC,True,2021-06-16 14:00 EDT,2021-06-16 18:00,2021-06-16,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20210616a.htm
 CPI-2021-07-13,CPI,True,2021-07-13 08:30 EDT,2021-07-13 12:30,2021-07-13,CPI for 2021-06,,https://www.bls.gov/news.release/archives/cpi_07132021.htm
@@ -48,27 +50,33 @@ CPI-2022-03-10,CPI,True,2022-03-10 08:30 EST,2022-03-10 13:30,2022-03-10,CPI for
 FOMC-2022-03-16,FOMC,True,2022-03-16 14:00 EDT,2022-03-16 18:00,2022-03-16,hike 25 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm
 CPI-2022-04-12,CPI,True,2022-04-12 08:30 EDT,2022-04-12 12:30,2022-04-12,CPI for 2022-03,,https://www.bls.gov/news.release/archives/cpi_04122022.htm
 FOMC-2022-05-04,FOMC,True,2022-05-04 14:00 EDT,2022-05-04 18:00,2022-05-04,hike 50 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20220504a.htm
+CRYPTO-2022-05-09-2,CRYPTO,False,,2022-05-09,2022-05-09,Terra/UST depeg and LUNA collapse,UST first slipped 7 May; second depeg Mon 9 May with BTC -10% that day; BTC broke $30k early 10 May; LUNA collapse 10-12 May,https://www.coindesk.com/tech/2022/05/10/ust-stablecoin-veers-wildly-from-dollar-peg-heres-the-latest/
 CPI-2022-05-11,CPI,True,2022-05-11 08:30 EDT,2022-05-11 12:30,2022-05-11,CPI for 2022-04,,https://www.bls.gov/news.release/archives/cpi_05112022.htm
 CPI-2022-06-10,CPI,True,2022-06-10 08:30 EDT,2022-06-10 12:30,2022-06-10,CPI for 2022-05,,https://www.bls.gov/news.release/archives/cpi_06102022.htm
+CRYPTO-2022-06-13-3,CRYPTO,False,,2022-06-13 02:10,2022-06-13,Celsius freezes withdrawals,Announced Sun 12 Jun 22:10 ET = Mon 13 Jun UTC,https://blockworks.co/news/celsius-lending-platform-suspends-withdrawals-and-transfers
 FOMC-2022-06-15,FOMC,True,2022-06-15 14:00 EDT,2022-06-15 18:00,2022-06-15,hike 75 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20220615a.htm
 CPI-2022-07-13,CPI,True,2022-07-13 08:30 EDT,2022-07-13 12:30,2022-07-13,CPI for 2022-06,,https://www.bls.gov/news.release/archives/cpi_07132022.htm
 FOMC-2022-07-27,FOMC,True,2022-07-27 14:00 EDT,2022-07-27 18:00,2022-07-27,hike 75 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20220727a.htm
 CPI-2022-08-10,CPI,True,2022-08-10 08:30 EDT,2022-08-10 12:30,2022-08-10,CPI for 2022-07,,https://www.bls.gov/news.release/archives/cpi_08102022.htm
 CPI-2022-09-13,CPI,True,2022-09-13 08:30 EDT,2022-09-13 12:30,2022-09-13,CPI for 2022-08,,https://www.bls.gov/news.release/archives/cpi_09132022.htm
+CRYPTO-2022-09-15-4,CRYPTO,True,,2022-09-15 06:42,2022-09-15,Ethereum Merge (proof of stake),TTD reached 06:42:42 UTC; date set by EF Mainnet Merge announcement of 24 Aug 2022,https://ethereum.org/en/history/
 FOMC-2022-09-21,FOMC,True,2022-09-21 14:00 EDT,2022-09-21 18:00,2022-09-21,hike 75 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20220921a.htm
 CPI-2022-10-13,CPI,True,2022-10-13 08:30 EDT,2022-10-13 12:30,2022-10-13,CPI for 2022-09,,https://www.bls.gov/news.release/archives/cpi_10132022.htm
 FOMC-2022-11-02,FOMC,True,2022-11-02 14:00 EDT,2022-11-02 18:00,2022-11-02,hike 75 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20221102a.htm
+CRYPTO-2022-11-08-5,CRYPTO,False,,2022-11-08,2022-11-08,"FTX collapse (Binance deal, withdrawals halted)",Binance deal tweeted shortly after 11:00 ET (~16:00 UTC) per Reuters; Binance walked away 9 Nov,https://www.coindesk.com/business/2022/11/08/ftx-reaches-deal-with-binance-amid-liquidity-scare-sam-bankman-fried-says/
 CPI-2022-11-10,CPI,True,2022-11-10 08:30 EST,2022-11-10 13:30,2022-11-10,CPI for 2022-10,,https://www.bls.gov/news.release/archives/cpi_11102022.htm
 CPI-2022-12-13,CPI,True,2022-12-13 08:30 EST,2022-12-13 13:30,2022-12-13,CPI for 2022-11,,https://www.bls.gov/news.release/archives/cpi_12132022.htm
 FOMC-2022-12-14,FOMC,True,2022-12-14 14:00 EST,2022-12-14 19:00,2022-12-14,hike 50 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20221214a.htm
 CPI-2023-01-12,CPI,True,2023-01-12 08:30 EST,2023-01-12 13:30,2023-01-12,CPI for 2022-12,,https://www.bls.gov/news.release/archives/cpi_01122023.htm
 FOMC-2023-02-01,FOMC,True,2023-02-01 14:00 EST,2023-02-01 19:00,2023-02-01,hike 25 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20230201a.htm
 CPI-2023-02-14,CPI,True,2023-02-14 08:30 EST,2023-02-14 13:30,2023-02-14,CPI for 2023-01,,https://www.bls.gov/news.release/archives/cpi_02142023.htm
+CRYPTO-2023-03-11-6,CRYPTO,False,,2023-03-11 03:11,2023-03-11,SVB failure and USDC depeg,SVB closed Fri 10 Mar; Circle tweet 22:11 ET Fri 10 Mar = Sat 11 Mar UTC; USDC fell to ~$0.87; recovered after 12 Mar backstop,https://fortune.com/crypto/2023/03/10/circle-reveals-3-3-billion-stuck-silicon-valley-bank-usdc-wobbles-against-peg
 CPI-2023-03-14,CPI,True,2023-03-14 08:30 EDT,2023-03-14 12:30,2023-03-14,CPI for 2023-02,,https://www.bls.gov/news.release/archives/cpi_03142023.htm
 FOMC-2023-03-22,FOMC,True,2023-03-22 14:00 EDT,2023-03-22 18:00,2023-03-22,hike 25 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20230322a.htm
 CPI-2023-04-12,CPI,True,2023-04-12 08:30 EDT,2023-04-12 12:30,2023-04-12,CPI for 2023-03,,https://www.bls.gov/news.release/archives/cpi_04122023.htm
 FOMC-2023-05-03,FOMC,True,2023-05-03 14:00 EDT,2023-05-03 18:00,2023-05-03,hike 25 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20230503a.htm
 CPI-2023-05-10,CPI,True,2023-05-10 08:30 EDT,2023-05-10 12:30,2023-05-10,CPI for 2023-04,,https://www.bls.gov/news.release/archives/cpi_05102023.htm
+CRYPTO-2023-06-05-7,CRYPTO,False,,2023-06-05,2023-06-05,SEC sues Binance (Coinbase on 6 June),SEC filed 13 charges against Binance and CZ; Coinbase was sued the next day,https://www.sec.gov/news/press-release/2023-101
 CPI-2023-06-13,CPI,True,2023-06-13 08:30 EDT,2023-06-13 12:30,2023-06-13,CPI for 2023-05,,https://www.bls.gov/news.release/archives/cpi_06132023.htm
 FOMC-2023-06-14,FOMC,True,2023-06-14 14:00 EDT,2023-06-14 18:00,2023-06-14,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20230614a.htm
 CPI-2023-07-12,CPI,True,2023-07-12 08:30 EDT,2023-07-12 12:30,2023-07-12,CPI for 2023-06,,https://www.bls.gov/news.release/archives/cpi_07122023.htm
@@ -81,18 +89,21 @@ FOMC-2023-11-01,FOMC,True,2023-11-01 14:00 EDT,2023-11-01 18:00,2023-11-01,hold,
 CPI-2023-11-14,CPI,True,2023-11-14 08:30 EST,2023-11-14 13:30,2023-11-14,CPI for 2023-10,,https://www.bls.gov/news.release/archives/cpi_11142023.htm
 CPI-2023-12-12,CPI,True,2023-12-12 08:30 EST,2023-12-12 13:30,2023-12-12,CPI for 2023-11,,https://www.bls.gov/news.release/archives/cpi_12122023.htm
 FOMC-2023-12-13,FOMC,True,2023-12-13 14:00 EST,2023-12-13 19:00,2023-12-13,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20231213a.htm
+CRYPTO-2024-01-10-8,CRYPTO,True,,2024-01-10,2024-01-10,SEC approves spot bitcoin ETFs,10 Jan was the final SEC deadline; approval after US close; fake SEC X post on 9 Jan moved prices a day early; trading began 11 Jan,https://www.sec.gov/news/statement/gensler-statement-spot-bitcoin-011023
 CPI-2024-01-11,CPI,True,2024-01-11 08:30 EST,2024-01-11 13:30,2024-01-11,CPI for 2023-12,,https://www.bls.gov/news.release/archives/cpi_01112024.htm
 FOMC-2024-01-31,FOMC,True,2024-01-31 14:00 EST,2024-01-31 19:00,2024-01-31,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20240131a.htm
 CPI-2024-02-13,CPI,True,2024-02-13 08:30 EST,2024-02-13 13:30,2024-02-13,CPI for 2024-01,,https://www.bls.gov/news.release/archives/cpi_02132024.htm
 CPI-2024-03-12,CPI,True,2024-03-12 08:30 EDT,2024-03-12 12:30,2024-03-12,CPI for 2024-02,,https://www.bls.gov/news.release/archives/cpi_03122024.htm
 FOMC-2024-03-20,FOMC,True,2024-03-20 14:00 EDT,2024-03-20 18:00,2024-03-20,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20240320a.htm
 CPI-2024-04-10,CPI,True,2024-04-10 08:30 EDT,2024-04-10 12:30,2024-04-10,CPI for 2024-03,,https://www.bls.gov/news.release/archives/cpi_04102024.htm
+CRYPTO-2024-04-20-9,CRYPTO,True,,2024-04-20 00:09,2024-04-20,Bitcoin halving,Block 840000 mined Fri 19 Apr 20:09 ET = Sat 20 Apr UTC,https://www.blockchain.com/explorer/blocks/btc/840000
 FOMC-2024-05-01,FOMC,True,2024-05-01 14:00 EDT,2024-05-01 18:00,2024-05-01,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20240501a.htm
 CPI-2024-05-15,CPI,True,2024-05-15 08:30 EDT,2024-05-15 12:30,2024-05-15,CPI for 2024-04,,https://www.bls.gov/news.release/archives/cpi_05152024.htm
 CPI-2024-06-12,CPI,True,2024-06-12 08:30 EDT,2024-06-12 12:30,2024-06-12,CPI for 2024-05,,https://www.bls.gov/news.release/archives/cpi_06122024.htm
 FOMC-2024-06-12,FOMC,True,2024-06-12 14:00 EDT,2024-06-12 18:00,2024-06-12,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20240612a.htm
 CPI-2024-07-11,CPI,True,2024-07-11 08:30 EDT,2024-07-11 12:30,2024-07-11,CPI for 2024-06,,https://www.bls.gov/news.release/archives/cpi_07112024.htm
 FOMC-2024-07-31,FOMC,True,2024-07-31 14:00 EDT,2024-07-31 18:00,2024-07-31,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20240731a.htm
+CRYPTO-2024-08-05-10,CRYPTO,False,,2024-08-05,2024-08-05,Yen carry-trade unwind sell-off,Sell-off started over the weekend and worsened in Asian hours Mon 5 Aug; ETH worst day since 2021,https://www.coindesk.com/markets/2024/08/05/first-mover-americas-bitcoin-crashes-to-50k-as-perfect-storm-hits-crypto-market
 CPI-2024-08-14,CPI,True,2024-08-14 08:30 EDT,2024-08-14 12:30,2024-08-14,CPI for 2024-07,,https://www.bls.gov/news.release/archives/cpi_08142024.htm
 CPI-2024-09-11,CPI,True,2024-09-11 08:30 EDT,2024-09-11 12:30,2024-09-11,CPI for 2024-08,,https://www.bls.gov/news.release/archives/cpi_09112024.htm
 FOMC-2024-09-18,FOMC,True,2024-09-18 14:00 EDT,2024-09-18 18:00,2024-09-18,cut 50 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm
@@ -104,6 +115,7 @@ FOMC-2024-12-18,FOMC,True,2024-12-18 14:00 EST,2024-12-18 19:00,2024-12-18,cut 2
 CPI-2025-01-15,CPI,True,2025-01-15 08:30 EST,2025-01-15 13:30,2025-01-15,CPI for 2024-12,,https://www.bls.gov/news.release/archives/cpi_01152025.htm
 FOMC-2025-01-29,FOMC,True,2025-01-29 14:00 EST,2025-01-29 19:00,2025-01-29,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20250129a.htm
 CPI-2025-02-12,CPI,True,2025-02-12 08:30 EST,2025-02-12 13:30,2025-02-12,CPI for 2025-01,,https://www.bls.gov/news.release/archives/cpi_02122025.htm
+CRYPTO-2025-02-21-11,CRYPTO,False,,2025-02-21 14:13,2025-02-21,Bybit hack,Cold wallet drained 14:13 UTC; Bybit CEO confirmed on X 15:44 UTC; linked to Lazarus Group,https://www.bybit.com/en/learn/this-week-in-bybit/bybit-security-incident-timeline
 CPI-2025-03-12,CPI,True,2025-03-12 08:30 EDT,2025-03-12 12:30,2025-03-12,CPI for 2025-02,,https://www.bls.gov/news.release/archives/cpi_03122025.htm
 FOMC-2025-03-19,FOMC,True,2025-03-19 14:00 EDT,2025-03-19 18:00,2025-03-19,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20250319a.htm
 CPI-2025-04-10,CPI,True,2025-04-10 08:30 EDT,2025-04-10 12:30,2025-04-10,CPI for 2025-03,,https://www.bls.gov/news.release/archives/cpi_04102025.htm
@@ -116,6 +128,7 @@ FOMC-2025-07-30,FOMC,True,2025-07-30 14:00 EDT,2025-07-30 18:00,2025-07-30,hold,
 CPI-2025-08-12,CPI,True,2025-08-12 08:30 EDT,2025-08-12 12:30,2025-08-12,CPI for 2025-07,,https://www.bls.gov/news.release/archives/cpi_08122025.htm
 CPI-2025-09-11,CPI,True,2025-09-11 08:30 EDT,2025-09-11 12:30,2025-09-11,CPI for 2025-08,,https://www.bls.gov/news.release/archives/cpi_09112025.htm
 FOMC-2025-09-17,FOMC,True,2025-09-17 14:00 EDT,2025-09-17 18:00,2025-09-17,cut 25 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20250917a.htm
+CRYPTO-2025-10-10-12,CRYPTO,False,,2025-10-10 20:50,2025-10-10,Tariff announcement and record liquidations,100% China tariff post 13:50 PT; earlier threat post 14:57 UTC; ~$19bn liquidated (record); already 11 Oct in Asia,https://www.presidency.ucsb.edu/documents/truth-social-posts-october-10-2025
 CPI-2025-10-24,CPI,True,2025-10-24 08:30 EDT,2025-10-24 12:30,2025-10-24,CPI for 2025-09 (delayed from 2025-10-15),Delayed by the 2025 lapse in appropriations; staff recalled to produce it,https://www.bls.gov/news.release/archives/cpi_10242025.htm
 FOMC-2025-10-29,FOMC,True,2025-10-29 14:00 EDT,2025-10-29 18:00,2025-10-29,cut 25 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm
 FOMC-2025-12-10,FOMC,True,2025-12-10 14:00 EST,2025-12-10 19:00,2025-12-10,cut 25 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm

@@ -2,8 +2,11 @@
 
 Hand-compiled from official pages; every row links the page it was taken from.
 `code/02_build_events.py` checks the three input tables, converts New York times
-to UTC and writes `events_utc.csv`. Tables first compiled with Claude (Anthropic)
-on 19 December 2026.
+to UTC and writes `events_utc.csv`.
+
+The FOMC and CPI tables were first compiled with Claude (Anthropic) on
+19 December 2026. Claude proposed the crypto shocks as candidates; I checked
+and set their dates, times, sources and classification.
 
 | File | What it holds | Source |
 |---|---|---|
@@ -26,6 +29,15 @@ date moved), `source_url`, `note`.
 `crypto_shocks.csv`: `date_utc`, `time_utc` (blank if only the day is known),
 `name`, `assets`, `known_in_advance` (`yes` / `no`), `verified` (`yes` / `no`),
 `source_url`, `note`.
+
+Timing convention for crypto shocks: `time_utc` is the moment of the event that
+triggered the main price move, where a source gives it. For announcements this
+is when they were published (Celsius, Circle, the FTX–Binance deal); for the
+Bybit hack it is the on-chain theft (14:13 UTC, confirmed publicly at 15:44);
+for October 2025 it is the 100% tariff post (20:50 UTC), which set off the
+liquidations, rather than the earlier threat post (14:57 UTC). The notes give
+the alternative times. Both fall on the same UTC day, so daily results do not
+depend on the choice.
 
 ## Cases worth knowing
 

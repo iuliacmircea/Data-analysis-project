@@ -1,0 +1,140 @@
+event_id,event_type,scheduled,time_new_york,time_utc,date_utc,detail,note,source_url
+CPI-2020-01-14,CPI,True,2020-01-14 08:30 EST,2020-01-14 13:30,2020-01-14,CPI for 2019-12,,https://www.bls.gov/news.release/archives/cpi_01142020.htm
+FOMC-2020-01-29,FOMC,True,2020-01-29 14:00 EST,2020-01-29 19:00,2020-01-29,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20200129a.htm
+CPI-2020-02-13,CPI,True,2020-02-13 08:30 EST,2020-02-13 13:30,2020-02-13,CPI for 2020-01,,https://www.bls.gov/news.release/archives/cpi_02132020.htm
+FOMC-2020-03-03,FOMC,False,2020-03-03 10:00 EST,2020-03-03 15:00,2020-03-03,cut 50 bp,"Emergency cut; meeting held March 2, statement released March 3",https://www.federalreserve.gov/newsevents/pressreleases/monetary20200303a.htm
+CPI-2020-03-11,CPI,True,2020-03-11 08:30 EDT,2020-03-11 12:30,2020-03-11,CPI for 2020-02,,https://www.bls.gov/news.release/archives/cpi_03112020.htm
+FOMC-2020-03-15,FOMC,False,2020-03-15 17:00 EDT,2020-03-15 21:00,2020-03-15,cut 100 bp,Emergency cut on a Sunday; replaced the March 17-18 meeting,https://www.federalreserve.gov/newsevents/pressreleases/monetary20200315a.htm
+FOMC-2020-03-23,FOMC,False,2020-03-23 08:00 EDT,2020-03-23 12:00,2020-03-23,hold,Open-ended Treasury and agency MBS purchases; rate unchanged,https://www.federalreserve.gov/newsevents/pressreleases/monetary20200323a.htm
+CPI-2020-04-10,CPI,True,2020-04-10 08:30 EDT,2020-04-10 12:30,2020-04-10,CPI for 2020-03,,https://www.bls.gov/news.release/archives/cpi_04102020.htm
+FOMC-2020-04-29,FOMC,True,2020-04-29 14:00 EDT,2020-04-29 18:00,2020-04-29,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20200429a.htm
+CPI-2020-05-12,CPI,True,2020-05-12 08:30 EDT,2020-05-12 12:30,2020-05-12,CPI for 2020-04,,https://www.bls.gov/news.release/archives/cpi_05122020.htm
+CPI-2020-06-10,CPI,True,2020-06-10 08:30 EDT,2020-06-10 12:30,2020-06-10,CPI for 2020-05,,https://www.bls.gov/news.release/archives/cpi_06102020.htm
+FOMC-2020-06-10,FOMC,True,2020-06-10 14:00 EDT,2020-06-10 18:00,2020-06-10,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20200610a.htm
+CPI-2020-07-14,CPI,True,2020-07-14 08:30 EDT,2020-07-14 12:30,2020-07-14,CPI for 2020-06,,https://www.bls.gov/news.release/archives/cpi_07142020.htm
+FOMC-2020-07-29,FOMC,True,2020-07-29 14:00 EDT,2020-07-29 18:00,2020-07-29,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20200729a.htm
+CPI-2020-08-12,CPI,True,2020-08-12 08:30 EDT,2020-08-12 12:30,2020-08-12,CPI for 2020-07,,https://www.bls.gov/news.release/archives/cpi_08122020.htm
+CPI-2020-09-11,CPI,True,2020-09-11 08:30 EDT,2020-09-11 12:30,2020-09-11,CPI for 2020-08,,https://www.bls.gov/news.release/archives/cpi_09112020.htm
+FOMC-2020-09-16,FOMC,True,2020-09-16 14:00 EDT,2020-09-16 18:00,2020-09-16,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20200916a.htm
+CPI-2020-10-13,CPI,True,2020-10-13 08:30 EDT,2020-10-13 12:30,2020-10-13,CPI for 2020-09,,https://www.bls.gov/news.release/archives/cpi_10132020.htm
+FOMC-2020-11-05,FOMC,True,2020-11-05 14:00 EST,2020-11-05 19:00,2020-11-05,hold,Thursday decision (meeting moved after the US election),https://www.federalreserve.gov/newsevents/pressreleases/monetary20201105a.htm
+CPI-2020-11-12,CPI,True,2020-11-12 08:30 EST,2020-11-12 13:30,2020-11-12,CPI for 2020-10,,https://www.bls.gov/news.release/archives/cpi_11122020.htm
+CPI-2020-12-10,CPI,True,2020-12-10 08:30 EST,2020-12-10 13:30,2020-12-10,CPI for 2020-11,,https://www.bls.gov/news.release/archives/cpi_12102020.htm
+FOMC-2020-12-16,FOMC,True,2020-12-16 14:00 EST,2020-12-16 19:00,2020-12-16,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20201216a.htm
+CPI-2021-01-13,CPI,True,2021-01-13 08:30 EST,2021-01-13 13:30,2021-01-13,CPI for 2020-12,,https://www.bls.gov/news.release/archives/cpi_01132021.htm
+FOMC-2021-01-27,FOMC,True,2021-01-27 14:00 EST,2021-01-27 19:00,2021-01-27,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20210127a.htm
+CPI-2021-02-10,CPI,True,2021-02-10 08:30 EST,2021-02-10 13:30,2021-02-10,CPI for 2021-01,,https://www.bls.gov/news.release/archives/cpi_02102021.htm
+CPI-2021-03-10,CPI,True,2021-03-10 08:30 EST,2021-03-10 13:30,2021-03-10,CPI for 2021-02,,https://www.bls.gov/news.release/archives/cpi_03102021.htm
+FOMC-2021-03-17,FOMC,True,2021-03-17 14:00 EDT,2021-03-17 18:00,2021-03-17,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20210317a.htm
+CPI-2021-04-13,CPI,True,2021-04-13 08:30 EDT,2021-04-13 12:30,2021-04-13,CPI for 2021-03,,https://www.bls.gov/news.release/archives/cpi_04132021.htm
+FOMC-2021-04-28,FOMC,True,2021-04-28 14:00 EDT,2021-04-28 18:00,2021-04-28,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20210428a.htm
+CPI-2021-05-12,CPI,True,2021-05-12 08:30 EDT,2021-05-12 12:30,2021-05-12,CPI for 2021-04,,https://www.bls.gov/news.release/archives/cpi_05122021.htm
+CPI-2021-06-10,CPI,True,2021-06-10 08:30 EDT,2021-06-10 12:30,2021-06-10,CPI for 2021-05,,https://www.bls.gov/news.release/archives/cpi_06102021.htm
+FOMC-2021-06-16,FOMC,True,2021-06-16 14:00 EDT,2021-06-16 18:00,2021-06-16,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20210616a.htm
+CPI-2021-07-13,CPI,True,2021-07-13 08:30 EDT,2021-07-13 12:30,2021-07-13,CPI for 2021-06,,https://www.bls.gov/news.release/archives/cpi_07132021.htm
+FOMC-2021-07-28,FOMC,True,2021-07-28 14:00 EDT,2021-07-28 18:00,2021-07-28,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20210728a.htm
+CPI-2021-08-11,CPI,True,2021-08-11 08:30 EDT,2021-08-11 12:30,2021-08-11,CPI for 2021-07,,https://www.bls.gov/news.release/archives/cpi_08112021.htm
+CPI-2021-09-14,CPI,True,2021-09-14 08:30 EDT,2021-09-14 12:30,2021-09-14,CPI for 2021-08,,https://www.bls.gov/news.release/archives/cpi_09142021.htm
+FOMC-2021-09-22,FOMC,True,2021-09-22 14:00 EDT,2021-09-22 18:00,2021-09-22,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20210922a.htm
+CPI-2021-10-13,CPI,True,2021-10-13 08:30 EDT,2021-10-13 12:30,2021-10-13,CPI for 2021-09,,https://www.bls.gov/news.release/archives/cpi_10132021.htm
+FOMC-2021-11-03,FOMC,True,2021-11-03 14:00 EDT,2021-11-03 18:00,2021-11-03,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20211103a.htm
+CPI-2021-11-10,CPI,True,2021-11-10 08:30 EST,2021-11-10 13:30,2021-11-10,CPI for 2021-10,,https://www.bls.gov/news.release/archives/cpi_11102021.htm
+CPI-2021-12-10,CPI,True,2021-12-10 08:30 EST,2021-12-10 13:30,2021-12-10,CPI for 2021-11,,https://www.bls.gov/news.release/archives/cpi_12102021.htm
+FOMC-2021-12-15,FOMC,True,2021-12-15 14:00 EST,2021-12-15 19:00,2021-12-15,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20211215a.htm
+CPI-2022-01-12,CPI,True,2022-01-12 08:30 EST,2022-01-12 13:30,2022-01-12,CPI for 2021-12,,https://www.bls.gov/news.release/archives/cpi_01122022.htm
+FOMC-2022-01-26,FOMC,True,2022-01-26 14:00 EST,2022-01-26 19:00,2022-01-26,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20220126a.htm
+CPI-2022-02-10,CPI,True,2022-02-10 08:30 EST,2022-02-10 13:30,2022-02-10,CPI for 2022-01,,https://www.bls.gov/news.release/archives/cpi_02102022.htm
+CPI-2022-03-10,CPI,True,2022-03-10 08:30 EST,2022-03-10 13:30,2022-03-10,CPI for 2022-02,,https://www.bls.gov/news.release/archives/cpi_03102022.htm
+FOMC-2022-03-16,FOMC,True,2022-03-16 14:00 EDT,2022-03-16 18:00,2022-03-16,hike 25 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm
+CPI-2022-04-12,CPI,True,2022-04-12 08:30 EDT,2022-04-12 12:30,2022-04-12,CPI for 2022-03,,https://www.bls.gov/news.release/archives/cpi_04122022.htm
+FOMC-2022-05-04,FOMC,True,2022-05-04 14:00 EDT,2022-05-04 18:00,2022-05-04,hike 50 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20220504a.htm
+CPI-2022-05-11,CPI,True,2022-05-11 08:30 EDT,2022-05-11 12:30,2022-05-11,CPI for 2022-04,,https://www.bls.gov/news.release/archives/cpi_05112022.htm
+CPI-2022-06-10,CPI,True,2022-06-10 08:30 EDT,2022-06-10 12:30,2022-06-10,CPI for 2022-05,,https://www.bls.gov/news.release/archives/cpi_06102022.htm
+FOMC-2022-06-15,FOMC,True,2022-06-15 14:00 EDT,2022-06-15 18:00,2022-06-15,hike 75 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20220615a.htm
+CPI-2022-07-13,CPI,True,2022-07-13 08:30 EDT,2022-07-13 12:30,2022-07-13,CPI for 2022-06,,https://www.bls.gov/news.release/archives/cpi_07132022.htm
+FOMC-2022-07-27,FOMC,True,2022-07-27 14:00 EDT,2022-07-27 18:00,2022-07-27,hike 75 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20220727a.htm
+CPI-2022-08-10,CPI,True,2022-08-10 08:30 EDT,2022-08-10 12:30,2022-08-10,CPI for 2022-07,,https://www.bls.gov/news.release/archives/cpi_08102022.htm
+CPI-2022-09-13,CPI,True,2022-09-13 08:30 EDT,2022-09-13 12:30,2022-09-13,CPI for 2022-08,,https://www.bls.gov/news.release/archives/cpi_09132022.htm
+FOMC-2022-09-21,FOMC,True,2022-09-21 14:00 EDT,2022-09-21 18:00,2022-09-21,hike 75 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20220921a.htm
+CPI-2022-10-13,CPI,True,2022-10-13 08:30 EDT,2022-10-13 12:30,2022-10-13,CPI for 2022-09,,https://www.bls.gov/news.release/archives/cpi_10132022.htm
+FOMC-2022-11-02,FOMC,True,2022-11-02 14:00 EDT,2022-11-02 18:00,2022-11-02,hike 75 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20221102a.htm
+CPI-2022-11-10,CPI,True,2022-11-10 08:30 EST,2022-11-10 13:30,2022-11-10,CPI for 2022-10,,https://www.bls.gov/news.release/archives/cpi_11102022.htm
+CPI-2022-12-13,CPI,True,2022-12-13 08:30 EST,2022-12-13 13:30,2022-12-13,CPI for 2022-11,,https://www.bls.gov/news.release/archives/cpi_12132022.htm
+FOMC-2022-12-14,FOMC,True,2022-12-14 14:00 EST,2022-12-14 19:00,2022-12-14,hike 50 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20221214a.htm
+CPI-2023-01-12,CPI,True,2023-01-12 08:30 EST,2023-01-12 13:30,2023-01-12,CPI for 2022-12,,https://www.bls.gov/news.release/archives/cpi_01122023.htm
+FOMC-2023-02-01,FOMC,True,2023-02-01 14:00 EST,2023-02-01 19:00,2023-02-01,hike 25 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20230201a.htm
+CPI-2023-02-14,CPI,True,2023-02-14 08:30 EST,2023-02-14 13:30,2023-02-14,CPI for 2023-01,,https://www.bls.gov/news.release/archives/cpi_02142023.htm
+CPI-2023-03-14,CPI,True,2023-03-14 08:30 EDT,2023-03-14 12:30,2023-03-14,CPI for 2023-02,,https://www.bls.gov/news.release/archives/cpi_03142023.htm
+FOMC-2023-03-22,FOMC,True,2023-03-22 14:00 EDT,2023-03-22 18:00,2023-03-22,hike 25 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20230322a.htm
+CPI-2023-04-12,CPI,True,2023-04-12 08:30 EDT,2023-04-12 12:30,2023-04-12,CPI for 2023-03,,https://www.bls.gov/news.release/archives/cpi_04122023.htm
+FOMC-2023-05-03,FOMC,True,2023-05-03 14:00 EDT,2023-05-03 18:00,2023-05-03,hike 25 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20230503a.htm
+CPI-2023-05-10,CPI,True,2023-05-10 08:30 EDT,2023-05-10 12:30,2023-05-10,CPI for 2023-04,,https://www.bls.gov/news.release/archives/cpi_05102023.htm
+CPI-2023-06-13,CPI,True,2023-06-13 08:30 EDT,2023-06-13 12:30,2023-06-13,CPI for 2023-05,,https://www.bls.gov/news.release/archives/cpi_06132023.htm
+FOMC-2023-06-14,FOMC,True,2023-06-14 14:00 EDT,2023-06-14 18:00,2023-06-14,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20230614a.htm
+CPI-2023-07-12,CPI,True,2023-07-12 08:30 EDT,2023-07-12 12:30,2023-07-12,CPI for 2023-06,,https://www.bls.gov/news.release/archives/cpi_07122023.htm
+FOMC-2023-07-26,FOMC,True,2023-07-26 14:00 EDT,2023-07-26 18:00,2023-07-26,hike 25 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20230726a.htm
+CPI-2023-08-10,CPI,True,2023-08-10 08:30 EDT,2023-08-10 12:30,2023-08-10,CPI for 2023-07,,https://www.bls.gov/news.release/archives/cpi_08102023.htm
+CPI-2023-09-13,CPI,True,2023-09-13 08:30 EDT,2023-09-13 12:30,2023-09-13,CPI for 2023-08,,https://www.bls.gov/news.release/archives/cpi_09132023.htm
+FOMC-2023-09-20,FOMC,True,2023-09-20 14:00 EDT,2023-09-20 18:00,2023-09-20,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20230920a.htm
+CPI-2023-10-12,CPI,True,2023-10-12 08:30 EDT,2023-10-12 12:30,2023-10-12,CPI for 2023-09,,https://www.bls.gov/news.release/archives/cpi_10122023.htm
+FOMC-2023-11-01,FOMC,True,2023-11-01 14:00 EDT,2023-11-01 18:00,2023-11-01,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20231101a.htm
+CPI-2023-11-14,CPI,True,2023-11-14 08:30 EST,2023-11-14 13:30,2023-11-14,CPI for 2023-10,,https://www.bls.gov/news.release/archives/cpi_11142023.htm
+CPI-2023-12-12,CPI,True,2023-12-12 08:30 EST,2023-12-12 13:30,2023-12-12,CPI for 2023-11,,https://www.bls.gov/news.release/archives/cpi_12122023.htm
+FOMC-2023-12-13,FOMC,True,2023-12-13 14:00 EST,2023-12-13 19:00,2023-12-13,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20231213a.htm
+CPI-2024-01-11,CPI,True,2024-01-11 08:30 EST,2024-01-11 13:30,2024-01-11,CPI for 2023-12,,https://www.bls.gov/news.release/archives/cpi_01112024.htm
+FOMC-2024-01-31,FOMC,True,2024-01-31 14:00 EST,2024-01-31 19:00,2024-01-31,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20240131a.htm
+CPI-2024-02-13,CPI,True,2024-02-13 08:30 EST,2024-02-13 13:30,2024-02-13,CPI for 2024-01,,https://www.bls.gov/news.release/archives/cpi_02132024.htm
+CPI-2024-03-12,CPI,True,2024-03-12 08:30 EDT,2024-03-12 12:30,2024-03-12,CPI for 2024-02,,https://www.bls.gov/news.release/archives/cpi_03122024.htm
+FOMC-2024-03-20,FOMC,True,2024-03-20 14:00 EDT,2024-03-20 18:00,2024-03-20,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20240320a.htm
+CPI-2024-04-10,CPI,True,2024-04-10 08:30 EDT,2024-04-10 12:30,2024-04-10,CPI for 2024-03,,https://www.bls.gov/news.release/archives/cpi_04102024.htm
+FOMC-2024-05-01,FOMC,True,2024-05-01 14:00 EDT,2024-05-01 18:00,2024-05-01,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20240501a.htm
+CPI-2024-05-15,CPI,True,2024-05-15 08:30 EDT,2024-05-15 12:30,2024-05-15,CPI for 2024-04,,https://www.bls.gov/news.release/archives/cpi_05152024.htm
+CPI-2024-06-12,CPI,True,2024-06-12 08:30 EDT,2024-06-12 12:30,2024-06-12,CPI for 2024-05,,https://www.bls.gov/news.release/archives/cpi_06122024.htm
+FOMC-2024-06-12,FOMC,True,2024-06-12 14:00 EDT,2024-06-12 18:00,2024-06-12,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20240612a.htm
+CPI-2024-07-11,CPI,True,2024-07-11 08:30 EDT,2024-07-11 12:30,2024-07-11,CPI for 2024-06,,https://www.bls.gov/news.release/archives/cpi_07112024.htm
+FOMC-2024-07-31,FOMC,True,2024-07-31 14:00 EDT,2024-07-31 18:00,2024-07-31,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20240731a.htm
+CPI-2024-08-14,CPI,True,2024-08-14 08:30 EDT,2024-08-14 12:30,2024-08-14,CPI for 2024-07,,https://www.bls.gov/news.release/archives/cpi_08142024.htm
+CPI-2024-09-11,CPI,True,2024-09-11 08:30 EDT,2024-09-11 12:30,2024-09-11,CPI for 2024-08,,https://www.bls.gov/news.release/archives/cpi_09112024.htm
+FOMC-2024-09-18,FOMC,True,2024-09-18 14:00 EDT,2024-09-18 18:00,2024-09-18,cut 50 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm
+CPI-2024-10-10,CPI,True,2024-10-10 08:30 EDT,2024-10-10 12:30,2024-10-10,CPI for 2024-09,,https://www.bls.gov/news.release/archives/cpi_10102024.htm
+FOMC-2024-11-07,FOMC,True,2024-11-07 14:00 EST,2024-11-07 19:00,2024-11-07,cut 25 bp,Thursday decision (meeting moved after the US election),https://www.federalreserve.gov/newsevents/pressreleases/monetary20241107a.htm
+CPI-2024-11-13,CPI,True,2024-11-13 08:30 EST,2024-11-13 13:30,2024-11-13,CPI for 2024-10,,https://www.bls.gov/news.release/archives/cpi_11132024.htm
+CPI-2024-12-11,CPI,True,2024-12-11 08:30 EST,2024-12-11 13:30,2024-12-11,CPI for 2024-11,,https://www.bls.gov/news.release/archives/cpi_12112024.htm
+FOMC-2024-12-18,FOMC,True,2024-12-18 14:00 EST,2024-12-18 19:00,2024-12-18,cut 25 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20241218a.htm
+CPI-2025-01-15,CPI,True,2025-01-15 08:30 EST,2025-01-15 13:30,2025-01-15,CPI for 2024-12,,https://www.bls.gov/news.release/archives/cpi_01152025.htm
+FOMC-2025-01-29,FOMC,True,2025-01-29 14:00 EST,2025-01-29 19:00,2025-01-29,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20250129a.htm
+CPI-2025-02-12,CPI,True,2025-02-12 08:30 EST,2025-02-12 13:30,2025-02-12,CPI for 2025-01,,https://www.bls.gov/news.release/archives/cpi_02122025.htm
+CPI-2025-03-12,CPI,True,2025-03-12 08:30 EDT,2025-03-12 12:30,2025-03-12,CPI for 2025-02,,https://www.bls.gov/news.release/archives/cpi_03122025.htm
+FOMC-2025-03-19,FOMC,True,2025-03-19 14:00 EDT,2025-03-19 18:00,2025-03-19,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20250319a.htm
+CPI-2025-04-10,CPI,True,2025-04-10 08:30 EDT,2025-04-10 12:30,2025-04-10,CPI for 2025-03,,https://www.bls.gov/news.release/archives/cpi_04102025.htm
+FOMC-2025-05-07,FOMC,True,2025-05-07 14:00 EDT,2025-05-07 18:00,2025-05-07,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20250507a.htm
+CPI-2025-05-13,CPI,True,2025-05-13 08:30 EDT,2025-05-13 12:30,2025-05-13,CPI for 2025-04,,https://www.bls.gov/news.release/archives/cpi_05132025.htm
+CPI-2025-06-11,CPI,True,2025-06-11 08:30 EDT,2025-06-11 12:30,2025-06-11,CPI for 2025-05,,https://www.bls.gov/news.release/archives/cpi_06112025.htm
+FOMC-2025-06-18,FOMC,True,2025-06-18 14:00 EDT,2025-06-18 18:00,2025-06-18,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20250618a.htm
+CPI-2025-07-15,CPI,True,2025-07-15 08:30 EDT,2025-07-15 12:30,2025-07-15,CPI for 2025-06,,https://www.bls.gov/news.release/archives/cpi_07152025.htm
+FOMC-2025-07-30,FOMC,True,2025-07-30 14:00 EDT,2025-07-30 18:00,2025-07-30,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20250730a.htm
+CPI-2025-08-12,CPI,True,2025-08-12 08:30 EDT,2025-08-12 12:30,2025-08-12,CPI for 2025-07,,https://www.bls.gov/news.release/archives/cpi_08122025.htm
+CPI-2025-09-11,CPI,True,2025-09-11 08:30 EDT,2025-09-11 12:30,2025-09-11,CPI for 2025-08,,https://www.bls.gov/news.release/archives/cpi_09112025.htm
+FOMC-2025-09-17,FOMC,True,2025-09-17 14:00 EDT,2025-09-17 18:00,2025-09-17,cut 25 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20250917a.htm
+CPI-2025-10-24,CPI,True,2025-10-24 08:30 EDT,2025-10-24 12:30,2025-10-24,CPI for 2025-09 (delayed from 2025-10-15),Delayed by the 2025 lapse in appropriations; staff recalled to produce it,https://www.bls.gov/news.release/archives/cpi_10242025.htm
+FOMC-2025-10-29,FOMC,True,2025-10-29 14:00 EDT,2025-10-29 18:00,2025-10-29,cut 25 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm
+FOMC-2025-12-10,FOMC,True,2025-12-10 14:00 EST,2025-12-10 19:00,2025-12-10,cut 25 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm
+CPI-2025-12-18,CPI,True,2025-12-18 08:30 EST,2025-12-18 13:30,2025-12-18,CPI for 2025-11 (delayed from 2025-12-10),Delayed by the 2025 lapse in appropriations,https://www.bls.gov/news.release/archives/cpi_12182025.htm
+CPI-2026-01-13,CPI,True,2026-01-13 08:30 EST,2026-01-13 13:30,2026-01-13,CPI for 2025-12,,https://www.bls.gov/news.release/archives/cpi_01132026.htm
+FOMC-2026-01-28,FOMC,True,2026-01-28 14:00 EST,2026-01-28 19:00,2026-01-28,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm
+CPI-2026-02-13,CPI,True,2026-02-13 08:30 EST,2026-02-13 13:30,2026-02-13,CPI for 2026-01 (delayed from 2026-02-11),Delayed by the 2026 lapse in appropriations,https://www.bls.gov/news.release/archives/cpi_02132026.htm
+CPI-2026-03-11,CPI,True,2026-03-11 08:30 EDT,2026-03-11 12:30,2026-03-11,CPI for 2026-02,,https://www.bls.gov/news.release/archives/cpi_03112026.htm
+FOMC-2026-03-18,FOMC,True,2026-03-18 14:00 EDT,2026-03-18 18:00,2026-03-18,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm
+CPI-2026-04-10,CPI,True,2026-04-10 08:30 EDT,2026-04-10 12:30,2026-04-10,CPI for 2026-03,,https://www.bls.gov/news.release/archives/cpi_04102026.htm
+FOMC-2026-04-29,FOMC,True,2026-04-29 14:00 EDT,2026-04-29 18:00,2026-04-29,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm
+CPI-2026-05-12,CPI,True,2026-05-12 08:30 EDT,2026-05-12 12:30,2026-05-12,CPI for 2026-04,,https://www.bls.gov/news.release/archives/cpi_05122026.htm
+CPI-2026-06-10,CPI,True,2026-06-10 08:30 EDT,2026-06-10 12:30,2026-06-10,CPI for 2026-05,,https://www.bls.gov/news.release/archives/cpi_06102026.htm
+FOMC-2026-06-17,FOMC,True,2026-06-17 14:00 EDT,2026-06-17 18:00,2026-06-17,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm
+CPI-2026-07-14,CPI,True,2026-07-14 08:30 EDT,2026-07-14 12:30,2026-07-14,CPI for 2026-06,,https://www.bls.gov/news.release/archives/cpi_07142026.htm
+FOMC-2026-07-29,FOMC,True,2026-07-29 14:00 EDT,2026-07-29 18:00,2026-07-29,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm
+CPI-2026-08-12,CPI,True,2026-08-12 08:30 EDT,2026-08-12 12:30,2026-08-12,CPI for 2026-07,,https://www.bls.gov/news.release/archives/cpi_08122026.htm
+CPI-2026-09-11,CPI,True,2026-09-11 08:30 EDT,2026-09-11 12:30,2026-09-11,CPI for 2026-08,,https://www.bls.gov/news.release/archives/cpi_09112026.htm
+FOMC-2026-09-16,FOMC,True,2026-09-16 14:00 EDT,2026-09-16 18:00,2026-09-16,hike 25 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm
+CPI-2026-10-14,CPI,True,2026-10-14 08:30 EDT,2026-10-14 12:30,2026-10-14,CPI for 2026-09,,https://www.bls.gov/news.release/archives/cpi_10142026.htm
+FOMC-2026-10-28,FOMC,True,2026-10-28 14:00 EDT,2026-10-28 18:00,2026-10-28,hold,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm
+CPI-2026-11-10,CPI,True,2026-11-10 08:30 EST,2026-11-10 13:30,2026-11-10,CPI for 2026-10,,https://www.bls.gov/news.release/archives/cpi_11102026.htm

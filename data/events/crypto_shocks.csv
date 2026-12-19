@@ -1,0 +1,14 @@
+date_utc,time_utc,name,assets,known_in_advance,verified,source_url,note
+2020-03-12,,COVID crash (Black Thursday),BTC ETH,,no,,candidate: check date and add source
+2021-05-19,,"May 2021 crash (China crackdown, leverage flush)",BTC ETH,,no,,candidate: check date and add source
+2022-05-09,,Terra/UST depeg and LUNA collapse,BTC ETH,,no,,candidate: check date and add source
+2022-06-13,,Celsius freezes withdrawals,BTC ETH,,no,,candidate: check date and add source
+2022-09-15,,Ethereum Merge (proof of stake),ETH,,no,,candidate: check date and add source
+2022-11-08,,"FTX collapse (Binance deal, withdrawals halted)",BTC ETH,,no,,candidate: check date and add source
+2023-03-11,,SVB failure and USDC depeg,BTC ETH,,no,,candidate: check date and add source
+2023-06-05,,SEC sues Binance (Coinbase on 6 June),BTC ETH,,no,,candidate: check date and add source
+2024-01-10,,SEC approves spot bitcoin ETFs,BTC,,no,,candidate: check date and add source
+2024-04-20,,Bitcoin halving,BTC,,no,,candidate: check date and add source
+2024-08-05,,Yen carry-trade unwind sell-off,BTC ETH,,no,,candidate: check date and add source
+2025-02-21,,Bybit hack,BTC ETH,,no,,candidate: check date and add source
+2025-10-10,,Tariff announcement and record liquidations,BTC ETH,,no,,candidate: check date and add source

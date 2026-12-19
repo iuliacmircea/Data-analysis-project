@@ -1,0 +1,3 @@
+# Packages needed to run the code
+pandas>=2.0
+tzdata  # time-zone database; needed on Windows for America/New_York

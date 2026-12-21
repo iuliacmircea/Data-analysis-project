@@ -143,7 +143,7 @@ def scores(pred, X):
     out["days"] = out["days"].astype(int)
     return out
 
-# helper function used to save forecasts, written with Claude
+# helper functions used to save and load forecasts, written with Claude
 
 def save_forecasts(forecasts, name):
     """Save {(symbol, model): forecast series} to data/forecasts/<name>.csv."""
@@ -152,4 +152,14 @@ def save_forecasts(forecasts, name):
     table = pd.concat(forecasts, names=["symbol", "model", "date"]).rename("forecast").reset_index()
     table.to_csv(folder / f"{name}.csv", index=False)
     return table
-    
+
+def load_forecasts(name):
+    """Read data/forecasts/<name>.csv back as {(symbol, model): forecast series}."""
+    table = pd.read_csv(DATA / "forecasts" / f"{name}.csv", parse_dates=["date"])
+    return {key: g.set_index("date")["forecast"] for key, g in table.groupby(["symbol", "model"])}
+
+# helper function used to compute the scores of a model setting on the 2023 validation year, written by myself
+
+def validation_mse(X, inputs, make_model):
+    pred = walk_forward(X, inputs, make_model, start = valid_start, end = valid_end)
+    return ((X.loc[pred.index,"y"] - pred) ** 2).mean()

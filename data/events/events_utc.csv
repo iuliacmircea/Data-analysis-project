@@ -63,7 +63,7 @@ CRYPTO-2022-09-15-4,CRYPTO,True,,2022-09-15 06:42,2022-09-15,Ethereum Merge (pro
 FOMC-2022-09-21,FOMC,True,2022-09-21 14:00 EDT,2022-09-21 18:00,2022-09-21,hike 75 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20220921a.htm
 CPI-2022-10-13,CPI,True,2022-10-13 08:30 EDT,2022-10-13 12:30,2022-10-13,CPI for 2022-09,,https://www.bls.gov/news.release/archives/cpi_10132022.htm
 FOMC-2022-11-02,FOMC,True,2022-11-02 14:00 EDT,2022-11-02 18:00,2022-11-02,hike 75 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20221102a.htm
-CRYPTO-2022-11-08-5,CRYPTO,False,,2022-11-08,2022-11-08,"FTX collapse (Binance deal, withdrawals halted)",Binance deal tweeted shortly after 11:00 ET (~16:00 UTC) per Reuters; Binance walked away 9 Nov,https://www.coindesk.com/business/2022/11/08/ftx-reaches-deal-with-binance-amid-liquidity-scare-sam-bankman-fried-says/
+CRYPTO-2022-11-08-5,CRYPTO,False,,2022-11-08 16:00,2022-11-08,"FTX collapse (Binance deal, withdrawals halted)",Binance deal tweeted shortly after 11:00 ET (~16:00 UTC) per Reuters; Binance walked away 9 Nov,https://www.coindesk.com/business/2022/11/08/ftx-reaches-deal-with-binance-amid-liquidity-scare-sam-bankman-fried-says/
 CPI-2022-11-10,CPI,True,2022-11-10 08:30 EST,2022-11-10 13:30,2022-11-10,CPI for 2022-10,,https://www.bls.gov/news.release/archives/cpi_11102022.htm
 CPI-2022-12-13,CPI,True,2022-12-13 08:30 EST,2022-12-13 13:30,2022-12-13,CPI for 2022-11,,https://www.bls.gov/news.release/archives/cpi_12132022.htm
 FOMC-2022-12-14,FOMC,True,2022-12-14 14:00 EST,2022-12-14 19:00,2022-12-14,hike 50 bp,,https://www.federalreserve.gov/newsevents/pressreleases/monetary20221214a.htm

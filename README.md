@@ -1,6 +1,6 @@
 # Forecasting realised volatility around macro events: can ML beat HAR?
 
-Project for Advanced Data Analytics, HEC Lausanne, autumn 2026. Iulia Mircea.
+Project for Advanced Data Analysis, HEC Lausanne, autumn 2026. Iulia-Cristina Mircea.
 
 The project forecasts the daily realised variance of Bitcoin and Ether one day
 ahead and compares ridge, lasso, gradient boosting, an LSTM and a Gaussian process
@@ -62,5 +62,5 @@ steps 1 to 3 can be skipped, and `09_compare.ipynb` runs without refitting any m
 
 ## Use of AI
 
-Code was written with Claude (Anthropic). Each file states its origin, and the
+The code was in part written with Claude (Anthropic). Each file states its origin, and the
 appendix of the paper lists all tools used.

@@ -4,7 +4,7 @@ Hand-compiled from official pages; every row links the page it was taken from.
 `code/02_build_events.py` checks the three input tables, converts New York times
 to UTC and writes `events_utc.csv`.
 
-The FOMC and CPI tables were first compiled with Claude (Anthropic) on
+The FOMC and CPI tables were first compiled with Claude on
 19 December 2026. Claude proposed the crypto shocks as candidates; I checked
 and set their dates, times, sources and classification.
 

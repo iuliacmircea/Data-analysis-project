@@ -34,7 +34,7 @@ Jupyter asks for a kernel, choose the standard Python 3 kernel.
 | `code/09_compare.ipynb` | significance tests, trading test and main figure | seconds |
 
 `code/helpers.py` holds the functions that several notebooks share. Run the two
-scripts from the repository folder, for example `python code/01_get_data.py`.
+scripts from the repository folder, for example `python code/01_get_data.py`. You can open the notebooks in JupyterLab and run all cells. They find the project folder themselves, also in Nuvolos.
 
 The times are approximate and were measured on a Windows laptop without a GPU.
 

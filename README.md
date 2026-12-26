@@ -8,7 +8,7 @@ with the HAR model. It asks whether machine learning beats HAR in general, and o
 the days of US macro announcements (FOMC decisions and CPI releases) in particular.
 
 - Paper: `paper.pdf`
-- Recording: LINK
+- Recording: [recording.mp4](https://github.com/iuliacmircea/Data-analysis-project/releases/download/recording/recording.mp4)
 
 ## Install
 
